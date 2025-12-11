@@ -38,7 +38,7 @@ public class IceSniperBullet : MonoBehaviour
 
         Vector2 direction = (target.position - transform.position).normalized;
 
-        rb.velocity = direction * bulletSpeed;
+        rb.linearVelocity = direction * bulletSpeed;
     }
 
     //bullet layer only collides with enemy layer
@@ -57,7 +57,7 @@ public class IceSniperBullet : MonoBehaviour
 
             if (radius > 0)
             {
-                rb.velocity = new Vector2(0, 0);
+                rb.linearVelocity = new Vector2(0, 0);
                 StartCoroutine(Explosion());
             }
         }

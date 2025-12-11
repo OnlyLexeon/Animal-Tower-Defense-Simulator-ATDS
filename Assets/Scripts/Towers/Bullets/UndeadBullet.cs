@@ -44,7 +44,7 @@ public class UndeadBullet : MonoBehaviour
 
         Vector2 direction = (target.position - transform.position).normalized;
 
-        rb.velocity = direction * bulletSpeed;
+        rb.linearVelocity = direction * bulletSpeed;
     }
 
     private void RotateTowardsTarget()
@@ -67,7 +67,7 @@ public class UndeadBullet : MonoBehaviour
                 if (collided == false)
                 {
                     collided = true;
-                    rb.velocity = new Vector2(0, 0);
+                    rb.linearVelocity = new Vector2(0, 0);
                     StartCoroutine(Explosion());
                 }
             }

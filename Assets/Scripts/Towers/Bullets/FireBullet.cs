@@ -34,7 +34,7 @@ public class FireBullet : MonoBehaviour
 
         Vector2 direction = (target.position - transform.position).normalized;
 
-        rb.velocity = direction * bulletSpeed;
+        rb.linearVelocity = direction * bulletSpeed;
     }
 
     //bullet layer only collides with enemy layer

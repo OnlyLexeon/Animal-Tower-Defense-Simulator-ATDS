@@ -58,7 +58,7 @@ public class WebBullet : MonoBehaviour
         if (!bulletHit)
         {
             Vector2 direction = (target.position - transform.position).normalized;
-            rb.velocity = direction * bulletSpeed;
+            rb.linearVelocity = direction * bulletSpeed;
         }
     }
 
@@ -86,7 +86,7 @@ public class WebBullet : MonoBehaviour
 
     private void TurnIntoWeb()
     {
-        rb.velocity = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
         rb.isKinematic = true;
         sr.sprite = web;
         webCollider.isTrigger = true;

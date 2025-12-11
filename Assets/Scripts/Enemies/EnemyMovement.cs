@@ -159,13 +159,13 @@ public class EnemyMovement : MonoBehaviour
         if (isCocooned || isFrozen)
         {
             // Stop movement if cocooned
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
             return;
         }
 
         Vector3 direction = (target.position - transform.position).normalized;
         //enemy moves to next element
-        rb.velocity = direction * moveSpeed;
+        rb.linearVelocity = direction * moveSpeed;
     }
 
     //updates the speed for slowdown or stun towers

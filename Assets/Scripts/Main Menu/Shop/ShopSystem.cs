@@ -18,6 +18,7 @@ public class ShopSystem : MonoBehaviour
     public bool hasCow = false;
     public bool hasOwl = false;
     public bool hasMantis = false;
+    public bool hasWebber = false;
 
     private void Start()
     {
@@ -53,6 +54,7 @@ public class ShopSystem : MonoBehaviour
         if (towerCode == 7) hasCow = true;
         if (towerCode == 8) hasOwl = true;
         if (towerCode == 9) hasMantis = true;
+        if (towerCode == 10) hasWebber = true;
     }
 
     public void SavePurchase()
@@ -67,6 +69,7 @@ public class ShopSystem : MonoBehaviour
         if (hasCow == true) PlayerPrefs.SetInt("hasCow", 1);
         if (hasOwl == true) PlayerPrefs.SetInt("hasOwl", 1);
         if (hasMantis == true) PlayerPrefs.SetInt("hasMantis", 1);
+        if (hasWebber == true) PlayerPrefs.SetInt("hasWebber", 1);
     }
 
     public void LoadPurchase()
@@ -81,6 +84,7 @@ public class ShopSystem : MonoBehaviour
         if (!PlayerPrefs.HasKey("hasCow")) hasCow = false;
         if (!PlayerPrefs.HasKey("hasOwl")) hasOwl = false;
         if (!PlayerPrefs.HasKey("hasMantis")) hasMantis = false;
+        if (!PlayerPrefs.HasKey("hasWebber")) hasWebber = false;
 
         if (PlayerPrefs.GetInt("hasBee") == 1) hasBee = true;
         if (PlayerPrefs.GetInt("hasSquirrel") == 1) hasSquirrel = true;
@@ -92,5 +96,6 @@ public class ShopSystem : MonoBehaviour
         if (PlayerPrefs.GetInt("hasCow") == 1) hasCow = true;
         if (PlayerPrefs.GetInt("hasOwl") == 1) hasOwl = true;
         if (PlayerPrefs.GetInt("hasMantis") == 1) hasMantis = true;
+        if (PlayerPrefs.GetInt("hasWebber") == 1) hasWebber = true;
     }
 }

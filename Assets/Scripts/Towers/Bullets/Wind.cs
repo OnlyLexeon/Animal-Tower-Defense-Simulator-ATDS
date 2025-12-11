@@ -60,7 +60,7 @@ public class Wind : MonoBehaviour
         if (target && !fading)
         {
             Vector2 direction = (target.position - transform.position).normalized;
-            rb.velocity = direction * bulletSpeed;
+            rb.linearVelocity = direction * bulletSpeed;
         }
        
         if (fading)

@@ -62,6 +62,6 @@ public class ArrowPath : MonoBehaviour
         Vector2 direction = (target.position - transform.position).normalized;
 
         //enemy moves to next element
-        rb.velocity = direction * moveSpeed;
+        rb.linearVelocity = direction * moveSpeed;
     }
 }

@@ -44,5 +44,6 @@ public class InventoryButtons : MonoBehaviour
         if (ShopSystem.instance.hasCow == true) button[9].gameObject.SetActive(true);
         if (ShopSystem.instance.hasOwl == true) button[10].gameObject.SetActive(true);
         if (ShopSystem.instance.hasMantis == true) button[11].gameObject.SetActive(true);
+        if (ShopSystem.instance.hasWebber == true) button[12].gameObject.SetActive(true);
     }
 }

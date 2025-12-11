@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8cafee8e6c9cc7b4f84c58522a8384ac
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - muteButton: {instanceID: 0}
+  - sr1: {fileID: 21300000, guid: 43c7fe6247976cd4bbbae84c0495d48f, type: 3}
+  - sr2: {fileID: 21300000, guid: 9683a354b61a42343b35ea7ae19916bd, type: 3}
+  - image: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

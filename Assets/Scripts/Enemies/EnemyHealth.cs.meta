@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 253914b67c3ca504a831a66a04f80b68
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - healthSlider: {instanceID: 0}
+  - clip: {instanceID: 0}
+  - skeletonPrefab: {fileID: 8289763588432418868, guid: a318addbf0359fc40ad28d6abeb861d6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

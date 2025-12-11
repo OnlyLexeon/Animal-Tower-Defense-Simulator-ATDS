@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9177315823695052471
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3618304506092941023}
+  - component: {fileID: 728915233118955768}
+  - component: {fileID: 7041818262764495128}
+  - component: {fileID: 8903999091063096989}
+  m_Layer: 0
+  m_Name: EndlessLevelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3618304506092941023
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177315823695052471}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &728915233118955768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177315823695052471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f65df2f325d049a3f93ca6f945418, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  startPoint:
+  - {fileID: 0}
+  - {fileID: 0}
+  jetpackLastPoint: {fileID: 0}
+  path: []
+  upgradeSound: {fileID: 8300000, guid: d8953c20e79e4984ebf76f8c48f36723, type: 3}
+  currency: 0
+  maxHealth: 100
+  health: 0
+  maxShield: 200
+  shield: 0
+  skipped: 0
+  towerLimit: 5
+  level: 0
+  demo: 0
+  towerAmount: 0
+  towerLimitLevel: 0
+  kills: 0
+  currentTime: 0
+--- !u!114 &7041818262764495128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177315823695052471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf6e327b6c39f574097e4a14acf30901, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyPrefabs:
+  - {fileID: 1577847072654650217, guid: de2cd3d4cf7fd564a97869603ff85c64, type: 3}
+  - {fileID: 1577847072654650217, guid: ed6af411a3d31eb4bb41f75c23312c6d, type: 3}
+  - {fileID: 1577847072654650217, guid: 70e126302b9b7684f84397f08734a235, type: 3}
+  - {fileID: 1577847072654650217, guid: 40a052fd75ca85547a5917eeaa205701, type: 3}
+  - {fileID: 1577847072654650217, guid: a72e842cd9abc584a9e8f2c37cd3a7b4, type: 3}
+  - {fileID: 1577847072654650217, guid: b354c8e53472a8e4f90f4f44c93cb286, type: 3}
+  - {fileID: 1577847072654650217, guid: d954d205502fad34fa0bac0e1e771105, type: 3}
+  - {fileID: 1577847072654650217, guid: a7bf3290a0fc2844ab8f92d7f4253a4e, type: 3}
+  - {fileID: 1577847072654650217, guid: 08a765adf4d073e45a0192d8d2842eb8, type: 3}
+  - {fileID: 1577847072654650217, guid: a0a6e5b0271b6dc4e90b64f93c0373d3, type: 3}
+  - {fileID: 1577847072654650217, guid: 9d45aa89b322b8d46a80aec67ecb23c2, type: 3}
+  - {fileID: 1577847072654650217, guid: fd262f1ebd0e97c43a0b2a4fb8069676, type: 3}
+  - {fileID: 1577847072654650217, guid: c2079510d7ea31146a1436d889bfac21, type: 3}
+  - {fileID: 1577847072654650217, guid: b3ad8f9797f4ac0478a5606eeb751355, type: 3}
+  - {fileID: 1577847072654650217, guid: a260fc7b23b428849a81fb1d134be2ee, type: 3}
+  - {fileID: 1577847072654650217, guid: 943e751f870997141953846a85f88a2d, type: 3}
+  - {fileID: 1577847072654650217, guid: 89115042f119bf94699a77f50845bb1d, type: 3}
+  - {fileID: 1577847072654650217, guid: 4c744ac0d86852c478e51795cd26dd10, type: 3}
+  - {fileID: 1577847072654650217, guid: 07b631b0a9ee4b146bbb4fff3fcfbfb4, type: 3}
+  bosses:
+  - {fileID: 1577847072654650217, guid: a1f64027f651369418ec20a42107f3d6, type: 3}
+  - {fileID: 1577847072654650217, guid: 3c2f746dfcd9cd7449f880727b5d63a4, type: 3}
+  pathArrows: {fileID: 1577847072654650217, guid: 23d429b9cb8beea44a297cad879dcc3a, type: 3}
+  NextWaveButton: {fileID: 0}
+  StartWaveButton: {fileID: 0}
+  anim: {fileID: 0}
+  maxCurrencyToEarn: 1000
+  moneyPerWave: 10
+  baseEnemies: 0
+  enemiesPerSecond: 0
+  difficultyScale: 0
+  currencyToEarn: 0
+  difficultyIncrement: 0
+  enemiesPerSecondIncrement: 0
+  isArcade: 0
+  prompt: []
+  enemyIndex: 1
+--- !u!114 &8903999091063096989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177315823695052471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6baf0625a1a73154e8c1c18077ea4b06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ishoveringUI: 0
